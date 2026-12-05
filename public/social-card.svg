@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img">
+  <title>Kitboy — build the kit</title>
+  <rect width="1200" height="630" fill="#f4f1e8"/>
+  <path d="M0 0h1200v18H0zM0 612h1200v18H0z" fill="#0a0a0b"/>
+  <path d="M56 78h1088M56 552h1088" stroke="#0a0a0b" stroke-width="3"/>
+  <g fill="#0a0a0b" font-family="Arial Narrow, Helvetica, sans-serif" font-weight="700">
+    <text x="58" y="58" font-size="22" letter-spacing="5">KITBOY / PROGRAM 01</text>
+    <text x="58" y="597" font-size="20" letter-spacing="4">KIT.BOY.DEV</text>
+  </g>
+  <g fill="#0a0a0b" font-family="Futura" font-weight="bold">
+    <text x="54" y="218" font-size="108">BUILD</text>
+    <text x="54" y="326" font-size="108">THE KIT.</text>
+  </g>
+  <rect x="58" y="368" width="490" height="9" fill="#ff4f00"/>
+  <text x="58" y="425" fill="#0a0a0b" font-family="Courier New, monospace" font-size="24" font-weight="700">MPC · SP-404MKII · M8 · ABLETON</text>
+  <text x="58" y="469" fill="#0a0a0b" font-family="Georgia, serif" font-size="25">Arrange samples. Shape banks. Export anywhere.</text>
+  <g transform="translate(704 106)">
+    <rect width="388" height="388" fill="#0a0a0b"/>
+    <g fill="#f4f4f5">
+      <rect x="48"  y="48"  width="61" height="61"/>
+      <rect x="125" y="48"  width="61" height="61"/>
+      <rect x="202" y="48"  width="61" height="61"/>
+      <rect x="279" y="48"  width="61" height="61"/>
+      <rect x="48"  y="125" width="61" height="61"/>
+      <rect x="125" y="125" width="61" height="61"/>
+      <rect x="202" y="125" width="61" height="61"/>
+      <rect x="279" y="125" width="61" height="61"/>
+      <rect x="48"  y="202" width="61" height="61"/>
+      <rect x="125" y="202" width="61" height="61"/>
+      <rect x="202" y="202" width="61" height="61"/>
+      <rect x="279" y="202" width="61" height="61"/>
+      <rect x="125" y="279" width="61" height="61"/>
+      <rect x="202" y="279" width="61" height="61"/>
+      <rect x="279" y="279" width="61" height="61"/>
+    </g>
+    <rect x="48" y="279" width="61" height="61" fill="#ff4f00"/>
+  </g>
+  <path d="M680 106v388M1116 106v388" stroke="#0a0a0b" stroke-width="2"/>
+</svg>
